@@ -1,0 +1,2 @@
+Third-party software served with this site:
+- Tesseract.js, tesseract.js-core and the English trained data: Apache License 2.0, https://github.com/naptha/tesseract.js
